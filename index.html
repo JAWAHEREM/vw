@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Volkswagen Store</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <style>
+     :root {
+      --vw-blue: #023e7d;
+      --vw-light-blue: #0466c8;
+      --vw-gray: #6c757d;
+      --vw-dark: #212529;
+      --accent:#50e3b2;
+      --text:white;
+      --bg:#0b0f14;
+      --card:#974d09;
+      --muted:#546880;
+    }
+  
+   
+    .about-section {
+      padding: 100px 0;
+      background-color: var(--vw-light-gray);
+    }
+    
+    .about-content {
+      margin-bottom: 50px;
+    }
+    
+    .team-card {
+      text-align: center;
+      margin-bottom: 30px;
+      transition: transform 0.3s ease;
+    }
+    
+    .team-card:hover {
+      transform: translateY(-10px);
+    }
+    
+    .team-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 5px solid white;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    /*about volskwagon name*/
+    .section-title {
+      position: relative;
+      margin-bottom: 60px;
+      text-align: center;
+    }
+
+
+     /* Products Section */
+     .products-section {
+      padding: 100px 0;
+    }
+    
+    .section-title {
+      position: relative;
+      margin-bottom: 60px;
+      text-align: center;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background-color: var(--vw-blue);
+    }
+    
+    .car-card {
+      border: none;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      margin-bottom: 30px;
+    }
+    
+    .car-card:hover {
+      transform: translateY(-10px);
+    }
+    
+    .car-card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    
+    .car-price {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--vw-blue);
+    }
+    
+    .btn-primary {
+      background-color: var(--vw-blue);
+      border-color: var(--vw-blue);
+    }
+    
+    .btn-outline-primary {
+      color: var(--vw-blue);
+      border-color: var(--vw-blue);
+    }
+    
+    .btn-outline-primary:hover {
+      background-color: var(--vw-blue);
+      color: rgb(114, 45, 45);
+    }
+  
+	
+
+    
+    /* Services Section */
+    .services-section {
+      padding: 100px 0;
+      background-color: var(--vw-light-gray);
+    }
+    
+    .service-item {
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 10px;
+      background-color: white;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+    
+    .service-item:hover {
+      transform: translateY(-10px);
+    }
+    
+    .service-icon {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: var(--vw-blue);
+    }
+    
+    
+
+     /* Contact Section */
+     .contact-section {
+      padding: 100px 0;
+    }
+    
+    .contact-form {
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      background-color: white;
+    }
+    
+    .map-container {
+      height: 50%;
+      min-height: 350px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+
+
+     /* Footer */
+     .footer {
+      background-color: var(--vw-dark);
+      color: white;
+      padding: 50px 0 20px;
+    }
+    
+    .footer-logo {
+      height: 60px;
+      margin-bottom: 20px;
+    }
+    
+    .footer h5 {
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    
+    .footer-links {
+      list-style: none;
+      padding-left: 0;
+    }
+    
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    
+    .footer-links a:hover {
+      color: white;
+    }
+    
+    .social-links {
+      margin-top: 20px;
+    }
+    
+    .social-links a {
+      color: white;
+      margin-right: 15px;
+      font-size: 1.5rem;
+      transition: color 0.3s ease;
+    }
+    
+    .social-links a:hover {
+      color: var(--vw-light-blue);
+    }
+    
+    .copyright {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+      color: rgba(255, 255, 255, 0.7);
+    }
+    
+    /* Modal Styles */
+    .modal-header {
+      background-color: var(--vw-blue);
+      color: white;
+    }
+    
+    .car-detail-img {
+      height: 300px;
+      object-fit: cover;
+    }
+    
+    .spec-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    
+    .spec-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .spec-list li:last-child {
+      border-bottom: none;
+    }
+    
+    .cart-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .cart-item img {
+      width: 80px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-right: 15px;
+    }
+    
+    .cart-item-details {
+      flex-grow: 1;
+    }
+    
+    .cart-item-price {
+      font-weight: bold;
+      color: var(--vw-blue);
+    }
+    
+    .cart-total {
+      font-size: 1.25rem;
+      font-weight: bold;
+      text-align: right;
+    }
+    
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .hero {
+        height: 70vh;
+      }
+      
+      .hero h1 {
+        font-size: 2rem;
+      }
+      
+      .about-section,
+      .products-section,
+      .services-section,
+      .contact-section {
+        padding: 60px 0;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .hero-content {
+        text-align: center;
+      }
+      
+      .navbar-brand img {
+        height: 30px;
+      }
+      
+      .section-title {
+        margin-bottom: 40px;
+      }
+    }
+    
+    /* Animation */
+    .fadeIn {
+      animation: fadeIn 1s ease-in-out;
+    }
+    
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }   
+   
+
+
+    
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif;background:linear-gradient(180deg,#0b0f14,#0d131a);color:var(--text)}
+    .navx{position:fixed;top:0;left:0;width:100%;z-index:1030;background:rgba(11,15,20,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .logo{width:36px;height:36px;border-radius:50%;border:2px solid #00b0ff;display:grid;place-items:center;font-weight:800;margin-right:.5rem}
+    .hero{position:relative;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden}
+    .hero video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+    .btn-accent{background:var(--accent);color:#012;border:none}
+   
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navx navbar navbar-expand-lg navbar-dark">
+  <div class="container-xxl py-2">
+    <a class="navbar-brand d-flex align-items-center text-light" href="#home"><div class="logo">VW</div><strong>Volkswagen</strong></a>
+    <div class="ms-auto d-flex align-items-center gap-2">
+      <a href="#home"class="btn btn-outline-light">Home</a>
+      <a href="#about" class="btn btn-outline-light">About</a>
+      <a href="#products" class="btn btn-outline-light">products</a>
+      <a href="#services" class="btn btn-outline-light">Services</a>
+      <a href="#contact" class="btn btn-outline-light">Contact</a>
+      <button class="btn btn-outline-light position-relative" data-bs-toggle="modal" data-bs-target="#cartModal">
+        Cart <span id="cartBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<header id="home" class="hero">
+  <video autoplay muted loop>
+    <source src="https://cdn.pixabay.com/video/2021/09/13/88481-606110665_tiny.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+  <div class="container">
+    <h1 class="display-4 fw-bold">Drive the Future with Volkswagen</h1>
+    <p class="lead">Premium cars, cutting-edge tech, and unbeatable performance.</p>
+    <a href="#products" class="btn btn-accent btn-lg me-2">Explore Models</a>
+    <a href="#contact" class="btn btn-outline-light btn-lg">Contact Us</a>
+  </div>
+</header>
+
+<!-- About -->
+<section id="about" class="about-section">
+  <div class="container">
+    <h2 class="section-title">About Volkswagen</h2>
+    <div class="row">
+      <div class="col-lg-6 about-content fadeIn">
+        <h3>Our Mission</h3>
+        <p>At Volkswagen, we believe in creating vehicles that bring joy to driving while maintaining the highest standards of safety, comfort, and environmental responsibility. Since our inception, we've been committed to innovation that serves people's needs and respects our planet.</p>
+        <h3 class="mt-4">Our History</h3>
+        <p>Founded in 1937, Volkswagen has grown from a single model to one of the world's leading automotive manufacturers. Through decades of engineering excellence, we've built a legacy of reliable, efficient, and exciting vehicles that have earned the trust of millions worldwide.</p>
+      </div>
+      <div class="col-lg-6">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="team-card fadeIn">
+              <img src="data:image/jpeg;base64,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" alt="Team Member" class="team-img">
+              <h4>Sarah Johnson</h4>
+              <p>Chief Executive Officer</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="team-card fadeIn">
+              <img src="data:image/jpeg;base64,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" alt="Team Member" class="team-img">
+              <h4>Michael Chen</h4>
+              <p>Head of Design</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="team-card fadeIn">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHSnx8VAPSaRGYilm_2tZ0WggFzI4wY_aqUw&s" alt="Team Member" class="team-img">
+              <h4>Anna Smith</h4>
+              <p>Chief Technology Officer</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="team-card fadeIn">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5jJ3TCAuEbEcSV_ItxTJWchouYXtG1AwMRw&s" alt="Team Member" class="team-img">
+              <h4>Robert Davis</h4>
+              <p>Sales Director</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <h2 class="section-title">Our Vehicles</h2>
+      <div class="row">
+        <!-- Car 1 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card car-card fadeIn">
+            <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Volkswagen Golf">
+            <div class="card-body">
+              <h5 class="card-title">Volkswagen Golf</h5>
+              <p class="car-price">25LKS</p>
+              <p class="card-text">The iconic hatchback with the perfect blend of performance, efficiency, and smart technology.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-primary view-details" data-id="1">View Details</button>
+                <button class="btn btn-primary buy-btn" data-id="1" data-name="Volkswagen Golf" data-price="25999" data-img="https://cdn.pixabay.com/photo/2017/03/20/04/57/truck-2158284_1280.jpg">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Car 2 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card car-card fadeIn">
+            <img src="https://spn-sta.spinny.com/blog/20220311174155/Volkswagen-Virtus-rear.jpg?compress=true&quality=80&w=800&dpr=2.6" class="card-img-top" alt="Volkswagen Tiguan">
+            <div class="card-body">
+              <h5 class="card-title">Volkswagen Tiguan</h5>
+              <p class="car-price">32LKS</p>
+              <p class="card-text">A versatile SUV that offers spacious comfort, advanced safety features, and robust performance.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-primary view-details" data-id="2">View Details</button>
+                <button class="btn btn-primary buy-btn" data-id="2" data-name="Volkswagen Tiguan" data-price="32499" data-img="https://cdn.pixabay.com/photo/2015/05/28/23/12/auto-788747_1280.jpg">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Car 3 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card car-card fadeIn">
+            <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Volkswagen ID.4">
+            <div class="card-body">
+              <h5 class="card-title">Volkswagen ID.4</h5>
+              <p class="car-price">39LKS</p>
+              <p class="card-text">The all-electric SUV designed for sustainable driving without compromising on style or performance.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-primary view-details" data-id="3">View Details</button>
+                <button class="btn btn-primary buy-btn" data-id="3" data-name="Volkswagen ID.4" data-price="39999" data-img="https://cdn.pixabay.com/photo/2016/12/07/21/50/car-1890494_1280.jpg">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Car 4 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card car-card fadeIn">
+            <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Volkswagen Passat">
+            <div class="card-body">
+              <h5 class="card-title">Volkswagen Passat</h5>
+              <p class="car-price">27LKS</p>
+              <p class="card-text">A refined sedan offering premium comfort, sophisticated technology, and elegant styling.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-primary view-details" data-id="4">View Details</button>
+                <button class="btn btn-primary buy-btn" data-id="4" data-name="Volkswagen Passat" data-price="27999" data-img="https://cdn.pixabay.com/photo/2016/04/01/12/16/car-1300629_1280.png">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Car 5 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card car-card fadeIn">
+            <img src="https://images.91wheels.com/assets/b_images/main/models/profile/profile1747634134.jpg" class="card-img-top" alt="Volkswagen Arteon">
+            <div class="card-body">
+              <h5 class="card-title">Volkswagen Arteon</h5>
+              <p class="car-price">42LKS</p>
+              <p class="card-text">A premium fastback sedan that combines striking design with dynamic driving characteristics.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-primary view-details" data-id="5">View Details</button>
+                <button class="btn btn-primary buy-btn" data-id="5" data-name="Volkswagen Arteon" data-price="42999" data-img="https://cdn.pixabay.com/photo/2014/09/07/22/34/car-438467_1280.jpg">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Car 6 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card car-card fadeIn">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGZkH_A_8nZimuG7MUTlEX3KSfYuTwKBsP2g&s" class="card-img-top" alt="Volkswagen Atlas">
+            <div class="card-body">
+              <h5 class="card-title">Volkswagen Atlas</h5>
+              <p class="car-price">35LKS</p>
+              <p class="card-text">A spacious 7-seater SUV designed for family adventures with ample cargo space and comfort.</p>
+              <div class="d-flex justify-content-between">
+                <button class="btn btn-outline-primary view-details" data-id="6">View Details</button>
+                <button class="btn btn-primary buy-btn" data-id="6" data-name="Volkswagen Atlas" data-price="35999" data-img="https://cdn.pixabay.com/photo/2017/11/08/14/39/fog-2930831_1280.jpg">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Services Section -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-item fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-coins"></i>
+            </div>
+            <h4 style="color:black;">Financing Options</h4>
+            <p style="color:black;">We offer flexible financing solutions tailored to your budget, with competitive interest rates and transparent terms to make your dream car affordable.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-item fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-car"></i>
+            </div>
+            <h4 style="color:black;">Test Drives</h4>
+            <p style="color:black;">Experience the performance and comfort of our vehicles firsthand with our no-pressure test drive service. Book online or visit our dealership.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-item fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h4 style="color:black;">Maintenance & Repairs</h4>
+            <p style="color:black;">Our certified technicians use genuine parts and state-of-the-art equipment to keep your Volkswagen running at peak performance.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-item fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h4 style="color:black;">Extended Warranty</h4>
+            <p style="color:black;">Protect your investment with our comprehensive extended warranty packages, offering peace of mind for years beyond the standard coverage.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-item fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-exchange-alt"></i>
+            </div>
+            <h4 style="color:black;">Trade-In Program</h4>
+            <p style="color:black;">Get fair value for your current vehicle when you upgrade to a new Volkswagen, with hassle-free appraisal and paperwork handling.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-item fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h4 style="color:black;">Customer Support</h4>
+            <p style="color:black;">Our dedicated team is ready to assist with any questions or concerns, providing exceptional service throughout your ownership journey.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+
+   <!-- Contact Section -->
+   <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="row">
+        <div class="col-lg-6 mb-4">
+          <div class="contact-form fadeIn">
+            <form id="contactForm">
+              <div class="mb-3">
+                <label for="name" class="form-label" style="color:black;">Your Name</label>
+                <input type="text" class="form-control" id="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label" style="color:black;">Email Address</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label" style="color:black;">Phone Number</label>
+                <input type="tel" class="form-control" id="phone">
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label" style="color:black;">Message</label>
+                <textarea class="form-control" id="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100" id="submitBtn" style="color:black;">Send Message</button>
+              <div class="d-none text-center mt-4" id="formSpinner">
+                <div class="spinner-border text-primary" role="status">
+                  <span class="visually-hidden">Loading...</span>
+                </div>
+                <p class="mt-2">Sending your message...</p>
+              </div>
+              <div class="d-none alert alert-success mt-4" id="formSuccess">
+                <i class="fas fa-check-circle"></i> Thank you for your message! Our team will contact you shortly.
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="map-container fadeIn">
+            <img src="https://cdn.pixabay.com/photo/2016/08/25/18/24/map-1620034_1280.png" alt="Dealership Location" class="img-fluid h-100 w-100 object-fit-cover">
+          </div>
+          <div class="mt-4 fadeIn">
+            <h4>Visit Our Dealership</h4>
+            <p><i class="fas fa-map-marker-alt me-2"></i> 123 Erode</p>
+            <p><i class="fas fa-phone me-2"></i> 8438073278</p>
+            <p><i class="fas fa-envelope me-2"></i> jawahere342@gmail.com</p>
+            <p><i class="fas fa-clock me-2"></i> Monday - Saturday: 9:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <img src="https://cdn.pixabay.com/photo/2013/02/12/09/07/volkswagen-80724_1280.png" alt="Volkswagen Logo" class="footer-logo">
+          <p>Your trusted Volkswagen dealer committed to excellence in service and customer satisfaction.</p>
+          <div class="social-links">
+            <a href="javascript:void(0)"><i class="fab fa-facebook-f"></i></a>
+            <a href="javascript:void(0)"><i class="fab fa-twitter"></i></a>
+            <a href="javascript:void(0)"><i class="fab fa-instagram"></i></a>
+            <a href="javascript:void(0)"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Vehicles</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>Vehicle Categories</h5>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)">Sedans</a></li>
+            <li><a href="javascript:void(0)">SUVs</a></li>
+            <li><a href="javascript:void(0)">Electric Vehicles</a></li>
+            <li><a href="javascript:void(0)">Compact Cars</a></li>
+            <li><a href="javascript:void(0)">Commercial Vehicles</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>Customer Support</h5>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)">FAQ</a></li>
+            <li><a href="javascript:void(0)">Financing</a></li>
+            <li><a href="javascript:void(0)">Service Scheduling</a></li>
+            <li><a href="javascript:void(0)">Parts & Accessories</a></li>
+            <li><a href="javascript:void(0)">Warranty Information</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2025 Volkswagen Dealership. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Car Details Modal -->
+   <section>
+    <div style="color:#0b0f14">
+  <div class="modal fade" id="carDetailsModal" tabindex="-1" aria-labelledby="carDetailsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="carDetailsModalLabel">Car Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-md-6">
+              <img src="" id="modalCarImage" class="img-fluid car-detail-img mb-3" alt="Car Image">
+              <div class="row">
+                <div class="col-4">
+                  <img src="" class="img-fluid mb-3 thumbnail" alt="Car Thumbnail">
+                </div>
+                <div class="col-4">
+                  <img src="" class="img-fluid mb-3 thumbnail" alt="Car Thumbnail">
+                </div>
+                <div class="col-4">
+                  <img src="" class="img-fluid mb-3 thumbnail" alt="Car Thumbnail">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h3 id="modalCarName"></h3>
+              <h4 id="modalCarPrice" class="car-price mb-4"></h4>
+              <h5>Specifications</h5>
+              <ul class="spec-list" id="modalCarSpecs">
+                <!-- Specs will be loaded here -->
+              </ul>
+            </div>
+          </div>
+          <div class="mt-3">
+            <h5>Description</h5>
+            <p id="modalCarDescription"></p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary" id="modalBuyBtn">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+  <!-- Cart Modal -->
+   <section>
+  <div style="color:#0b0f14"
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="cartModalLabel">Your Shopping Cart</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div id="cartContent">
+            <!-- Cart items will be displayed here -->
+            <div class="text-center py-5" id="emptyCartMessage">
+              <i class="fas fa-shopping-cart fa-3x mb-3 text-muted"></i>
+              <h4>Your cart is empty</h4>
+              <p>Start shopping to add vehicles to your cart</p>
+            </div>
+            <div id="cartItems" class="d-none">
+              <!-- Cart items will be added here -->
+            </div>
+            <div class="cart-total mt-4 d-none" id="cartTotalSection">
+              Total: <span id="cartTotal">$0</span>
+            </div>
+          </div>
+          <div id="checkoutForm" class="d-none mt-4">
+            <h4 class="mb-3">Checkout Information</h4>
+            <form id="orderForm">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="firstName" class="form-label">First Name</label>
+                  <input type="text" class="form-control" id="firstName" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="lastName" class="form-label">Last Name</label>
+                  <input type="text" class="form-control" id="lastName" required>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="checkoutEmail" required>
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="checkoutPhone" required>
+              </div>
+              <div class="mb-3">
+                <label for="address" class="form-label">Address</label>
+                <input type="text" class="form-control" id="address" required>
+              </div>
+              <div class="row">
+                <div class="col-md-5 mb-3">
+                  <label for="city" class="form-label">City</label>
+                  <input type="text" class="form-control" id="city" required>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <label for="state" class="form-label">State</label>
+                  <input type="text" class="form-control" id="state" required>
+                </div>
+                <div class="col-md-3 mb-3">
+                  <label for="zip" class="form-label">Zip Code</label>
+                  <input type="text" class="form-control" id="zip" required>
+                </div>
+              </div>
+              <h5 class="mt-4 mb-3">Payment Information</h5>
+              <div class="mb-3">
+                <label for="cardName" class="form-label">Name on Card</label>
+                <input type="text" class="form-control" id="cardName" required>
+              </div>
+              <div class="mb-3">
+                <label for="cardNumber" class="form-label">Card Number</label>
+                <input type="text" class="form-control" id="cardNumber" required>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="expDate" class="form-label">Expiration Date</label>
+                  <input type="text" class="form-control" id="expDate" placeholder="MM/YY" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="cvv" class="form-label">CVV</label>
+                  <input type="text" class="form-control" id="cvv" required>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary w-100 mt-3" id="placeOrderBtn">Place Order</button>
+              <div class="d-none text-center mt-4" id="orderSpinner">
+                <div class="spinner-border text-primary" role="status">
+                  <span class="visually-hidden">Loading...</span>
+                </div>
+                <p class="mt-2">Processing your order...</p>
+              </div>
+            </form>
+          </div>
+          <div id="orderConfirmation" class="d-none text-center py-5">
+            <i class="fas fa-check-circle fa-4x text-success mb-3"></i>
+            <h3>Order Placed Successfully!</h3>
+            <p class="mb-1">Thank you for your purchase.</p>
+            <p>Your order ID: <span id="orderId" class="fw-bold"></span></p>
+            <p class="mt-4">We'll send you an email confirmation shortly with all the details.</p>
+          </div>
+        </div>
+        <div class="modal-footer" id="cartFooter">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary d-none" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+  <!-- Bootstrap JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script id="app-script">
+    // Car data
+    const carData = [
+      {
+        id: 1,
+        name: "Volkswagen Golf",
+        price: 25999,
+        image: "data:image/jpeg;base64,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",
+        description: "The Volkswagen Golf is the perfect combination of style, efficiency and practicality. With its refined interior, advanced technology features, and responsive handling, the Golf delivers a premium driving experience in a compact package. Whether navigating city streets or heading out on the open highway, this iconic hatchback offers the versatility modern drivers demand.",
+        specs: [
+          "Engine: 1.4L Turbocharged",
+          "Horsepower: 147 hp",
+          "Transmission: 8-speed automatic",
+          "Fuel Economy: 29 city / 39 highway",
+          "Drive Type: Front-wheel drive",
+          "0-60 mph: 7.6 seconds",
+          "Cargo Space: 17.4 cubic feet"
+        ],
+        images: [
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz4Nxcc40ssZNBIoh_llXd5vwvCh51YeO-OQ&s",
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz4Nxcc40ssZNBIoh_llXd5vwvCh51YeO-OQ&s",
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz4Nxcc40ssZNBIoh_llXd5vwvCh51YeO-OQ&s"
+        ]
+      },
+      {
+        id: 2,
+        name: "Volkswagen Tiguan",
+        price: 32499,
+        image: "https://cdn.pixabay.com/photo/2015/05/28/23/12/auto-788747_1280.jpg",
+        description: "The Volkswagen Tiguan is a versatile compact SUV that offers a perfect balance of space, comfort and technology. With available third-row seating, advanced driver assistance features, and Volkswagen's renowned build quality, the Tiguan is designed to handle everything from daily commutes to weekend adventures with ease and style.",
+        specs: [
+          "Engine: 2.0L Turbocharged",
+          "Horsepower: 184 hp",
+          "Transmission: 8-speed automatic",
+          "Fuel Economy: 23 city / 30 highway",
+          "Drive Type: Front-wheel drive (AWD available)",
+          "Seating Capacity: 5 (7 with 3rd row)",
+          "Cargo Space: 73.4 cubic feet (max)"
+        ],
+        images: [
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz4Nxcc40ssZNBIoh_llXd5vwvCh51YeO-OQ&s",
+          "https://cdn.pixabay.com/photo/2017/03/27/14/56/auto-2179220_1280.jpg",
+          "https://cdn.pixabay.com/photo/2016/11/29/04/56/car-interior-1867619_1280.jpg"
+        ]
+      },
+      {
+        id: 3,
+        name: "Volkswagen ID.4",
+        price: 39999,
+        image: "https://cdn.pixabay.com/photo/2016/12/07/21/50/car-1890494_1280.jpg",
+        description: "The Volkswagen ID.4 represents the future of mobility, combining zero-emission electric driving with the versatility of an SUV. Featuring a sleek design, spacious interior, and impressive electric range, the ID.4 delivers a smooth, quiet ride with instant torque and responsive handling. Experience sustainable driving without compromise.",
+        specs: [
+          "Motor: Electric (Single or Dual Motor)",
+          "Power: Up to 295 hp (Dual Motor)",
+          "Battery: 82 kWh",
+          "Range: Up to 275 miles",
+          "Drive Type: Rear-wheel or All-wheel drive",
+          "0-60 mph: 5.7 seconds (AWD)",
+          "Fast Charging: 10-80% in ~38 minutes"
+        ],
+        images: [
+          "https://cdn.pixabay.com/photo/2016/12/07/21/50/car-1890494_1280.jpg",
+          "https://cdn.pixabay.com/photo/2021/01/05/06/40/car-5889598_1280.png",
+          "https://cdn.pixabay.com/photo/2020/03/24/20/59/car-4965698_1280.jpg"
+        ]
+      },
+      {
+        id: 4,
+        name: "Volkswagen Passat",
+        price: 27999,
+        image: "https://cdn.pixabay.com/photo/2016/04/01/12/16/car-1300629_1280.png",
+        description: "The Volkswagen Passat combines elegant design with German engineering excellence. This sophisticated midsize sedan offers exceptional interior space, refined ride quality, and premium features at a competitive price point. With its comfortable seating, advanced technology, and efficient powertrain, the Passat is ideal for both daily commuting and long-distance touring.",
+        specs: [
+          "Engine: 2.0L Turbocharged",
+          "Horsepower: 174 hp",
+          "Transmission: 6-speed automatic",
+          "Fuel Economy: 24 city / 36 highway",
+          "Drive Type: Front-wheel drive",
+          "Passenger Volume: 102 cubic feet",
+          "Trunk Space: 15.9 cubic feet"
+        ],
+        images: [
+          "https://cdn.pixabay.com/photo/2016/04/01/12/16/car-1300629_1280.png",
+          "https://cdn.pixabay.com/photo/2017/12/28/22/03/steering-wheel-3045402_1280.jpg",
+          "https://cdn.pixabay.com/photo/2017/12/28/22/22/steering-wheel-3045456_1280.jpg"
+        ]
+      },
+      {
+        id: 5,
+        name: "Volkswagen Arteon",
+        price: 42999,
+        image: "https://cdn.pixabay.com/photo/2014/09/07/22/34/car-438467_1280.jpg",
+        description: "The Volkswagen Arteon is a premium fastback sedan that makes a bold statement with its sleek, coupe-like silhouette and upscale design elements. Inside, the Arteon offers a luxurious cabin with high-quality materials, advanced technology, and generous passenger space. Performance matches its striking appearance, with a potent turbocharged engine and refined handling dynamics.",
+        specs: [
+          "Engine: 2.0L Turbocharged",
+          "Horsepower: 300 hp",
+          "Transmission: 7-speed DSG automatic",
+          "Fuel Economy: 22 city / 32 highway",
+          "Drive Type: All-wheel drive",
+          "0-60 mph: 5.6 seconds",
+          "Cargo Space: 27.2 cubic feet (with seats folded)"
+        ],
+        images: [
+          "https://cdn.pixabay.com/photo/2014/09/07/22/34/car-438467_1280.jpg",
+          "https://cdn.pixabay.com/photo/2016/04/19/06/03/steering-wheel-1338009_1280.jpg",
+          "https://cdn.pixabay.com/photo/2016/12/03/18/57/car-1880381_1280.jpg"
+        ]
+      },
+      {
+        id: 6,
+        name: "Volkswagen Atlas",
+        price: 35999,
+        image: "image/jpeg;base64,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",
+        description: "The Volkswagen Atlas is a spacious three-row SUV designed for families who need maximum versatility without sacrificing comfort or style. With room for seven passengers, generous cargo space, and a comprehensive suite of safety features, the Atlas handles everything from school runs to cross-country road trips with ease. Its robust performance and refined ride quality make it a standout in the midsize SUV segment.",
+        specs: [
+          "Engine: 3.6L V6",
+          "Horsepower: 276 hp",
+          "Transmission: 8-speed automatic",
+          "Fuel Economy: 18 city / 24 highway",
+          "Drive Type: All-wheel drive",
+          "Seating Capacity: 7",
+          "Cargo Space: Up to 96.8 cubic feet"
+        ],
+        images: [
+          "https://cdn.pixabay.com/photo/2017/11/08/14/39/fog-2930831_1280.jpg",
+          "https://cdn.pixabay.com/photo/2018/02/21/03/15/bmw-m4-3169357_1280.jpg",
+          "https://cdn.pixabay.com/photo/2014/07/05/08/30/gears-384453_1280.jpg"
+        ]
+      }
+    ];
+
+    // Initialize cart from localStorage
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    
+    // DOM Elements
+    const cartBadge = document.getElementById('cartBadge');
+    const checkoutBtn = document.getElementById('checkoutBtn');
+    const cartItems = document.getElementById('cartItems');
+    const emptyCartMessage = document.getElementById('emptyCartMessage');
+    const cartTotalSection = document.getElementById('cartTotalSection');
+    const cartTotal = document.getElementById('cartTotal');
+    const checkoutForm = document.getElementById('checkoutForm');
+    const orderForm = document.getElementById('orderForm');
+    const orderSpinner = document.getElementById('orderSpinner');
+    const orderConfirmation = document.getElementById('orderConfirmation');
+    const cartFooter = document.getElementById('cartFooter');
+    const orderId = document.getElementById('orderId');
+    const contactForm = document.getElementById('contactForm');
+    const formSpinner = document.getElementById('formSpinner');
+    const formSuccess = document.getElementById('formSuccess');
+    const submitBtn = document.getElementById('submitBtn');
+
+    // Update cart badge on page load
+    updateCartBadge();
+
+    // Event Listeners
+    document.addEventListener('DOMContentLoaded', function() {
+      // View Details buttons
+      document.querySelectorAll('.view-details').forEach(button => {
+        button.addEventListener('click', function() {
+          const carId = parseInt(this.dataset.id);
+          const car = carData.find(c => c.id === carId);
+          if (car) {
+            showCarDetails(car);
+          }
+        });
+      });
+
+      // Buy buttons
+      document.querySelectorAll('.buy-btn').forEach(button => {
+        button.addEventListener('click', function() {
+          const carId = parseInt(this.dataset.id);
+          const carName = this.dataset.name;
+          const carPrice = parseFloat(this.dataset.price);
+          const carImg = this.dataset.img;
+          
+          addToCart({
+            id: carId,
+            name: carName,
+            price: carPrice,
+            image: carImg,
+            quantity: 1
+          });
+        });
+      });
+
+      // Modal Buy button
+      document.getElementById('modalBuyBtn').addEventListener('click', function() {
+        const carIdStr = this.getAttribute('data-id');
+        if (carIdStr) {
+          const carId = parseInt(carIdStr);
+          const car = carData.find(c => c.id === carId);
+          if (car) {
+            addToCart({
+              id: car.id,
+              name: car.name,
+              price: car.price,
+              image: car.image,
+              quantity: 1
+            });
+            
+            // Close the details modal
+            const detailsModal = bootstrap.Modal.getInstance(document.getElementById('carDetailsModal'));
+            detailsModal.hide();
+          }
+        }
+      });
+
+      // Checkout button
+      checkoutBtn.addEventListener('click', function() {
+        showCheckoutForm();
+      });
+
+      // Order form submission
+      orderForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        placeOrder();
+      });
+
+      // Contact form submission
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        submitContactForm();
+      });
+    });
+
+    // Functions
+    function showCarDetails(car) {
+      const modal = document.getElementById('carDetailsModal');
+      const modalCarName = document.getElementById('modalCarName');
+      const modalCarPrice = document.getElementById('modalCarPrice');
+      const modalCarImage = document.getElementById('modalCarImage');
+      const modalCarSpecs = document.getElementById('modalCarSpecs');
+      const modalCarDescription = document.getElementById('modalCarDescription');
+      const modalBuyBtn = document.getElementById('modalBuyBtn');
+      const thumbnails = document.querySelectorAll('.thumbnail');
+      
+      modalCarName.textContent = car.name;
+      modalCarPrice.textContent = `$${car.price.toLocaleString()}`;
+      modalCarImage.src = car.image;
+      modalCarImage.alt = car.name;
+      modalCarDescription.textContent = car.description;
+      
+      // Set thumbnails if available
+      if (car.images && car.images.length > 0) {
+        car.images.forEach((img, index) => {
+          if (index < thumbnails.length) {
+            thumbnails[index].src = img;
+            thumbnails[index].alt = `${car.name} image ${index + 1}`;
+          }
+        });
+      }
+      
+      // Add specs
+      modalCarSpecs.innerHTML = '';
+      car.specs.forEach(spec => {
+        const li = document.createElement('li');
+        li.textContent = spec;
+        modalCarSpecs.appendChild(li);
+      });
+      
+      // Set buy button data
+      modalBuyBtn.setAttribute('data-id', car.id);
+      
+      // Show the modal
+      const carModal = new bootstrap.Modal(modal);
+      carModal.show();
+    }
+
+    function addToCart(item) {
+      // Check if item already exists in cart
+      const existingItemIndex = cart.findIndex(cartItem => cartItem.id === item.id);
+      
+      if (existingItemIndex >= 0) {
+        // Item exists, increment quantity
+        cart[existingItemIndex].quantity += 1;
+      } else {
+        // New item, add to cart
+        cart.push(item);
+      }
+      
+      // Save to localStorage
+      localStorage.setItem('cart', JSON.stringify(cart));
+      
+      // Update UI
+      updateCartBadge();
+      
+      // Show success toast
+      showToast(`${item.name} added to cart!`);
+    }
+
+    function updateCartBadge() {
+      const count = cart.reduce((total, item) => total + item.quantity, 0);
+      cartBadge.textContent = count;
+      
+      // Update checkout button visibility
+      if (count > 0) {
+        checkoutBtn.classList.remove('d-none');
+      } else {
+        checkoutBtn.classList.add('d-none');
+      }
+    }
+
+    function showToast(message) {
+      // Create toast container if it doesn't exist
+      let toastContainer = document.querySelector('.toast-container');
+      
+      if (!toastContainer) {
+        toastContainer = document.createElement('div');
+        toastContainer.className = 'toast-container position-fixed bottom-0 end-0 p-3';
+        document.body.appendChild(toastContainer);
+      }
+      
+      // Create toast element
+      const toastEl = document.createElement('div');
+      toastEl.className = 'toast show';
+      toastEl.setAttribute('role', 'alert');
+      toastEl.setAttribute('aria-live', 'assertive');
+      toastEl.setAttribute('aria-atomic', 'true');
+      
+      toastEl.innerHTML = `
+        <div class="toast-header">
+          <strong class="me-auto">Volkswagen</strong>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body">
+          ${message}
+        </div>
+      `;
+      
+      // Append to container
+      toastContainer.appendChild(toastEl);
+      
+      // Remove after 3 seconds
+      setTimeout(() => {
+        toastEl.remove();
+      }, 3000);
+    }
+
+    function updateCartModal() {
+      if (cart.length === 0) {
+        emptyCartMessage.classList.remove('d-none');
+        cartItems.classList.add('d-none');
+        cartTotalSection.classList.add('d-none');
+        return;
+      }
+      
+      // Hide empty message, show items
+      emptyCartMessage.classList.add('d-none');
+      cartItems.classList.remove('d-none');
+      cartTotalSection.classList.remove('d-none');
+      
+      // Clear existing items
+      cartItems.innerHTML = '';
+      
+      // Calculate total
+      let total = 0;
+      
+      // Add each item
+      cart.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        total += itemTotal;
+        
+        const itemElement = document.createElement('div');
+        itemElement.className = 'cart-item';
+        itemElement.innerHTML = `
+          <img src="${item.image}" alt="${item.name}">
+          <div class="cart-item-details">
+            <h5>${item.name}</h5>
+            <div class="d-flex align-items-center">
+              <button class="btn btn-sm btn-outline-secondary me-2 decrease-qty" data-id="${item.id}">-</button>
+              <span>${item.quantity}</span>
+              <button class="btn btn-sm btn-outline-secondary ms-2 increase-qty" data-id="${item.id}">+</button>
+            </div>
+          </div>
+          <div class="cart-item-price">
+            $${itemTotal.toLocaleString()}
+          </div>
+          <button class="btn btn-sm btn-danger ms-3 remove-item" data-id="${item.id}">
+            <i class="fas fa-trash"></i>
+          </button>
+        `;
+        
+        cartItems.appendChild(itemElement);
+      });
+      
+      // Update total
+      cartTotal.textContent = `$${total.toLocaleString()}`;
+      
+      // Add event listeners for quantity buttons
+      document.querySelectorAll('.increase-qty').forEach(button => {
+        button.addEventListener('click', function() {
+          const id = parseInt(this.dataset.id);
+          increaseQuantity(id);
+        });
+      });
+      
+      document.querySelectorAll('.decrease-qty').forEach(button => {
+        button.addEventListener('click', function() {
+          const id = parseInt(this.dataset.id);
+          decreaseQuantity(id);
+        });
+      });
+      
+      document.querySelectorAll('.remove-item').forEach(button => {
+        button.addEventListener('click', function() {
+          const id = parseInt(this.dataset.id);
+          removeItem(id);
+        });
+      });
+    }
+
+    function increaseQuantity(id) {
+      const itemIndex = cart.findIndex(item => item.id === id);
+      if (itemIndex >= 0) {
+        cart[itemIndex].quantity += 1;
+        localStorage.setItem('cart', JSON.stringify(cart));
+        updateCartBadge();
+        updateCartModal();
+      }
+    }
+
+    function decreaseQuantity(id) {
+      const itemIndex = cart.findIndex(item => item.id === id);
+      if (itemIndex >= 0) {
+        cart[itemIndex].quantity -= 1;
+        
+        if (cart[itemIndex].quantity <= 0) {
+          // Remove item if quantity is zero
+          removeItem(id);
+          return;
+        }
+        
+        localStorage.setItem('cart', JSON.stringify(cart));
+        updateCartBadge();
+        updateCartModal();
+      }
+    }
+
+    function removeItem(id) {
+      cart = cart.filter(item => item.id !== id);
+      localStorage.setItem('cart', JSON.stringify(cart));
+      updateCartBadge();
+      updateCartModal();
+    }
+
+    function showCheckoutForm() {
+      cartItems.classList.add('d-none');
+      cartTotalSection.classList.add('d-none');
+      checkoutForm.classList.remove('d-none');
+      checkoutBtn.classList.add('d-none');
+    }
+
+    function placeOrder() {
+      // Disable form and show spinner
+      document.getElementById('placeOrderBtn').disabled = true;
+      orderSpinner.classList.remove('d-none');
+      
+      // Simulate API call
+      setTimeout(() => {
+        // Hide spinner and form
+        orderSpinner.classList.add('d-none');
+        checkoutForm.classList.add('d-none');
+        
+        // Generate random order ID
+        const randomOrderId = 'VW-' + Math.floor(Math.random() * 1000000).toString().padStart(6, '0');
+        orderId.textContent = randomOrderId;
+        
+        // Show confirmation
+        orderConfirmation.classList.remove('d-none');
+        
+        // Hide footer buttons
+        cartFooter.classList.add('d-none');
+        
+        // Clear cart
+        cart = [];
+        localStorage.setItem('cart', JSON.stringify(cart));
+        updateCartBadge();
+      }, 2000);
+    }
+
+    function submitContactForm() {
+      // Disable form and show spinner
+      submitBtn.disabled = true;
+      formSpinner.classList.remove('d-none');
+      
+      // Simulate API call
+      setTimeout(() => {
+        // Hide spinner and form fields
+        formSpinner.classList.add('d-none');
+        document.querySelector('#contactForm .form-control').disabled = true;
+        
+        // Show success message
+        formSuccess.classList.remove('d-none');
+      }, 2000);
+    }
+
+    // Initialize Bootstrap functionality
+    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(tooltip => {
+      new bootstrap.Tooltip(tooltip);
+    });
+    
+    // Cart modal event
+    document.getElementById('cartModal').addEventListener('show.bs.modal', function() {
+      updateCartModal();
+    });
+    
+    // Animation on scroll
+    window.addEventListener('scroll', revealOnScroll);
+    
+    function revealOnScroll() {
+      const elements = document.querySelectorAll('.fadeIn');
+      for (let i = 0; i < elements.length; i++) {
+        const elementTop = elements[i].getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        if (elementTop < windowHeight - 100) {
+          elements[i].style.opacity = 1;
+          elements[i].style.transform = 'translateY(0)';
+        }
+      }
+    }
+    
+    // Initial animation check
+    revealOnScroll();
+  </script>
+</body>
+</html>
+ 
